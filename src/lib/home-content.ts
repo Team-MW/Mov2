@@ -83,19 +83,6 @@ const FALLBACK_SLIDES: HomeEditorialSlide[] = [
     accent: "#00645A",
     videoUrl: null,
   },
-  {
-    kind: "editorial",
-    eyebrow: "Nouveau au magasin",
-    titre: "Découvrez notre nouveau bar à salade Picadeli !",
-    description:
-      "Composez votre propre salade sur-mesure avec des ingrédients frais, sains et gourmands. Le bar à salade Picadeli est maintenant disponible dans votre Marché de Mo'.",
-    image: "/images/partenaires/picadeli-salade.webp",
-    imageAlt: "Bar à salade Picadeli",
-    ctaLabel: "Découvrir Picadeli",
-    ctaHref: "/picadeli",
-    accent: "#6BC172",
-    videoUrl: null,
-  },
 ];
 
 function slideRowToEntry(row: any): HomeEditorialSlide {
@@ -144,8 +131,7 @@ const FALLBACK_MARQUEE: string[] = [
   "Fruits exotiques",
   "20 000+ références",
   "60 ans d'expérience familiale",
-  "Disponible sur Too Good To Go",
-  "Nouveau Bar à salade Picadeli"
+  "Disponible sur Too Good To Go"
 ];
 
 /**
